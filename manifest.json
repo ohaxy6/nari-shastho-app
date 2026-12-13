@@ -1,0 +1,35 @@
+{
+  "name": "নারী স্বাস্থ্য",
+  "short_name": "নারী স্বাস্থ্য",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFF6F1",
+  "theme_color": "#D45D8A",
+  "description": "মহিলাদের স্বাস্থ্য সহায়ক — পিরিয়ড ট্র্যাকার ও গর্ভাবস্থা গাইড",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
